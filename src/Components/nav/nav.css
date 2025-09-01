@@ -1,0 +1,60 @@
+/* Container */
+.home {
+  width: 100%;
+  height: 40px;
+}
+
+/* Top bar */
+.topbar {
+  display: flex;
+  justify-content: space-between; /* left & right */
+  align-items: center;
+  padding: 8px 24px;
+
+  font-size: 14px;
+  color: #ffffff; /* dark gray */
+  position: sticky; /* upar chipka rahe */
+  top: 0;
+  z-index: 50;
+}
+
+/* Social icons - left side */
+.social-icons {
+  display: flex;
+  gap: 16px; /* spacing between icons */
+}
+
+.social-icons a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #3b82f6; /* hover color (blue) */
+}
+
+/* Contact info - right side */
+.contact {
+  display: flex;
+  gap: 10px; /* spacing between call & email */
+  align-items: center;
+  
+ 
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* spacing between icon & text */
+  font-size: 14px;
+  margin-left: 120px;
+  
+
+ 
+}
+
+.contact-item svg {
+  font-size: 18px; /* icon size */
+}
