@@ -1,0 +1,24 @@
+.home {
+  
+  width: 100%;
+  background-color: lightblue;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  gap: 15px; /* icons aur contact ke beech space */
+}
+
+.home svg {
+  font-size: 20px;
+  color: black;
+  cursor: pointer;
+}
+
+.contact {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* number aur email ke beech space */
+  margin-left: 750px; /* icons se thoda aage */
+  font-size: 16px;
+  color: black;
+}
