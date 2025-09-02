@@ -1,0 +1,104 @@
+/* Universal reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between; /* left and right links at edges */
+  align-items: center;
+  padding: 12px 24px;
+  background-color: #eceef1;
+  color: #000;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  height: 70px; /* enough height for logo */
+  position: relative;}
+
+.right{
+  margin-left: 300px;
+}
+
+.nav-links {
+
+  list-style: none;
+  display: flex;
+  gap: 26px;
+  align-items: center;
+}
+
+.nav-links li a {
+  
+  color: #000000;
+  text-decoration: none;
+  font-size: 1.3rem;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #3b82f6; /* blue on hover */
+}
+
+/* Contribute Button */
+.contribute-btn {
+  background-color: #1ec61e; /* blue */
+  color: #000000;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 14px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+   /* Add this to move button slightly up */
+  transform: translateY(-4px); /* adjust value as needed */
+}
+
+.contribute-btn:hover {
+  background-color: #2563eb; /* darker blue on hover */
+}
+
+/* Center Logo */
+.nav-logo {
+  width: 120px;
+  height: 110px;
+  border-radius: 50%; /* circle */
+  background-color: #fff; /* optional background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%) translateY(-10%);
+  z-index: 101;
+}
+
+.nav-logo img {
+  width: 95%;
+  height: 90%;
+  object-fit: contain;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none; /* hide links on mobile */
+    position: absolute;
+    top: 100px;
+    left: 0;
+    right: 0;
+    background-color: #1f2937;
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+    border-radius: 8px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+}

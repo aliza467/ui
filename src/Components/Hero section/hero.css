@@ -1,0 +1,58 @@
+.hero {
+   position: relative;
+  width: 100%;
+  height: 100vh; /* full screen height */
+  overflow: hidden;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* crop kare container ke hisab se */
+  object-position: center; /* image center pe focus ho */
+}
+
+.hero-text {
+  position: absolute;
+  top: 60%;
+  left: 30%;
+  transform: translate(-50%, -50%);
+ 
+  color: #fff;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+
+.health {
+  font-size: 1rem;
+  background-color: orangered;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  display: inline-block; /* important: width content ke hisab se */
+  margin-top: 20px;}
+
+.health2{
+    font-size: 50px ;}
+
+.contribute-btn {
+  font-size: 1rem;
+  background-color: #39B54A#339424; /* blue color */
+  padding: 10px 20px;
+  border: none;
+  border-radius: 26px;
+  color: #fff;
+  cursor: pointer;
+  display: inline-block; /* important: width content ke hisab se */
+  margin-top: 20px;
+  margin-right: 10px; /* spacing between buttons */    
+}
+
+
